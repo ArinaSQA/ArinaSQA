@@ -29,40 +29,45 @@ I enjoy developing modern digital solutions and working with innovative technolo
 </a>
 </p>
 
+
 ---
 
 ### 🛠️ Tech Stack
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=js,react,nextjs,ts,angular&theme=dark"/>
+<p>
+<img src="https://skillicons.dev/icons?i=js,react,reactnative,nextjs,ts,angular&theme=dark"/>
+</p>
 
 **Backend**
 
+<p>
 <img src="https://skillicons.dev/icons?i=nodejs,express,python,laravel,django,postgres&theme=dark"/>
+<img src="https://img.shields.io/badge/Socket.IO-000?style=flat-square&logo=socket.io"/>
+</p>
 
 **Database**
 
+<p>
 <img src="https://skillicons.dev/icons?i=mongodb,mysql,supabase&theme=dark"/>
+</p>
 
 **AI / Automation**
 
+<p>
 <img src="https://skillicons.dev/icons?i=openai&theme=dark"/>
 <img src="https://img.shields.io/badge/Claude-555?style=flat-square"/>
 <img src="https://img.shields.io/badge/n8n-555?style=flat-square"/>
 <img src="https://img.shields.io/badge/Make-555?style=flat-square"/>
+</p>
 
 **Tools**
 
-<img src="https://skillicons.dev/icons?i=aws,docker,firebase,git,github,postman,vscode,figma,vercel,linux&theme=dark"/>
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=ArinaSQA&show_icons=true&theme=dark&hide_border=true&title_color=58A6FF"/>
+<p>
+<img src="https://skillicons.dev/icons?i=aws,docker,firebase,git,github,cursor,postman,vscode,figma,vercel,linux&theme=dark"/>
 </p>
+
 
 ---
 
