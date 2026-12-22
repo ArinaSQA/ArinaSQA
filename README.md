@@ -1,13 +1,13 @@
 
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Welcome%20to%20My%20Profile&fontSize=35&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%"/>
+</p>
+
 <h2 align="center">Hi, I'm Arina 👋</h2>
 
-<p align="center">
-<b>Full Stack Developer • React Native • AI Automation Engineer</b>
-</p>
+<h4 align="center">Full Stack Developer • React Native Developer • AI Automation Engineer</h4>
 
-<p align="center">
-<code>2+ Years of Experience</code>
-</p>
+<p align="center">2+ Years of Experience</p>
 
 ---
 
