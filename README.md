@@ -21,30 +21,6 @@ I specialize in Web Application Testing, Mobile App Testing, API Testing, and So
 
 My focus is on identifying bugs, improving application performance, ensuring functionality, and delivering seamless user experiences.
 
-
-<p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Welcome%20to%20My%20Profile&fontSize=35&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%"/>
-</p>
-
-<h2 align="center">Hi, I'm Arina 👋</h2>
-
-<h4 align="center">Software QA Engineer | Web & Mobile App Tester</h4>
-
-<p align="center">
-2+ Years of Experience
-</p>
-
----
-
-### 🚀 About Me
-
-I'm Arina, a passionate Software QA Engineer with 2+ years of experience in Software Quality Assurance.
-
-I specialize in Web Application Testing, Mobile App Testing, API Testing, and Software Quality Assurance.
-
-My focus is on identifying bugs, improving application performance, ensuring functionality, and delivering seamless user experiences.
-
-
 ### 🧩 How I Manage My QA Work
 
 - 🔍 **Understand Requirements:** I carefully review project requirements and user stories before starting testing.
@@ -63,8 +39,8 @@ My focus is on identifying bugs, improving application performance, ensuring fun
 ### 🎯 My Testing Approach
 
 I believe in testing from the user's perspective, focusing on real-world scenarios, edge cases, usability, and overall product quality. My goal is to find issues early and help deliver reliable web and mobile applications.
----
 
+---
 
 ### 📫 Connect With Me
 
@@ -160,3 +136,4 @@ I believe in testing from the user's perspective, focusing on real-world scenari
 - AI-Powered Software Testing
 - Performance & Regression Testing
 - End-to-End Testing
+
