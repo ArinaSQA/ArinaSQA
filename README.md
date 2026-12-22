@@ -41,14 +41,18 @@ My focus is on identifying bugs, improving application performance, ensuring fun
 I believe in testing from the user's perspective, focusing on real-world scenarios, edge cases, usability, and overall product quality. My goal is to find issues early and help deliver reliable web and mobile applications.
 
 ---
+## 📬 Connect With Me
 
-### 📫 Connect With Me
+<p align="left">
+  <a href="https://github.com/YOUR-GITHUB-USERNAME">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
 
-<p align="center">
-<a href="https://github.com/ArinaSQA">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+  <a href="mailto:arinashahid35@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
 </p>
+
 
 ---
 
