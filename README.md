@@ -21,7 +21,50 @@ I specialize in Web Application Testing, Mobile App Testing, API Testing, and So
 
 My focus is on identifying bugs, improving application performance, ensuring functionality, and delivering seamless user experiences.
 
+
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Welcome%20to%20My%20Profile&fontSize=35&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%"/>
+</p>
+
+<h2 align="center">Hi, I'm Arina 👋</h2>
+
+<h4 align="center">Software QA Engineer | Web & Mobile App Tester</h4>
+
+<p align="center">
+2+ Years of Experience
+</p>
+
 ---
+
+### 🚀 About Me
+
+I'm Arina, a passionate Software QA Engineer with 2+ years of experience in Software Quality Assurance.
+
+I specialize in Web Application Testing, Mobile App Testing, API Testing, and Software Quality Assurance.
+
+My focus is on identifying bugs, improving application performance, ensuring functionality, and delivering seamless user experiences.
+
+
+### 🧩 How I Manage My QA Work
+
+- 🔍 **Understand Requirements:** I carefully review project requirements and user stories before starting testing.
+- 📝 **Test Planning:** I prepare test scenarios, test cases, and checklists based on project needs.
+- 🧪 **Test Execution:** I perform functional, UI, usability, responsive, cross-browser, and regression testing.
+- 📱 **Web & Mobile Testing:** I test websites and mobile applications across different browsers, devices, and screen sizes.
+- 🐞 **Bug Reporting:** I identify, document, prioritize, and track bugs with clear steps to reproduce and supporting screenshots or recordings.
+- 🔄 **Bug Retesting:** I verify fixes and perform regression testing to ensure existing features still work correctly.
+- 🤝 **Team Collaboration:** I communicate with developers and team members to resolve issues and improve product quality.
+- 🚀 **Final Quality Check:** I perform final testing before release to help deliver a stable and user-friendly product.
+
+### 📌 My QA Workflow
+
+`Requirement Analysis` → `Test Planning` → `Test Case Design` → `Test Execution` → `Bug Reporting` → `Retesting` → `Regression Testing` → `Final QA Sign-off`
+
+### 🎯 My Testing Approach
+
+I believe in testing from the user's perspective, focusing on real-world scenarios, edge cases, usability, and overall product quality. My goal is to find issues early and help deliver reliable web and mobile applications.
+---
+
 
 ### 📫 Connect With Me
 
